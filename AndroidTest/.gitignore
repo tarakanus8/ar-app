@@ -1,0 +1,17 @@
+/keys/
+/output/
+/ar/
+/ort/
+/model/
+/core.aar
+/android-*/
+/compare/classes/
+/compare/generated/
+/compare/Trace.exe
+/compare/FaceReactions_trace.cs
+/compare/mesh.bin
+*.apk
+*.p12
+*.jks
+*.keystore
+__pycache__/

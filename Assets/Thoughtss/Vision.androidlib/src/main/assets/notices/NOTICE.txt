@@ -1,0 +1,10 @@
+Thoughtss 1.4.5 / local facial expression recognition
+expression.onnx is the unmodified OpenCV Zoo Progressive Teacher MobileFaceNet
+facial_expression_recognition_mobilefacenet_2022july.onnx (Apache 2.0, LICENSE-CV).
+https://github.com/opencv/opencv_zoo/tree/main/models/facial_expression_recognition
+Contributed by Jing Jiang and Chengrui Wang.
+Reference layout and normalization from the project's facial_fer_model.py.
+Copyright (C) 2022, Shenzhen Institute of Artificial Intelligence and Robotics for Society, all rights reserved.
+Third party copyrights are property of their respective owners.
+ONNX Runtime 1.22.0 by Microsoft (MIT, LICENSE-ORT and ThirdPartyNotices.txt).
+https://github.com/microsoft/onnxruntime/tree/v1.22.0

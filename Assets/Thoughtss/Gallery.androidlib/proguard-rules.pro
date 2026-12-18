@@ -1,0 +1,1 @@
+-keep class com.thoughtss.gallery.PhotoGallery { public static void save(...); }

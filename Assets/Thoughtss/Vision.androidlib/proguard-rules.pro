@@ -1,0 +1,2 @@
+-keep class com.thoughtss.vision.** { *; }
+-keep class ai.onnxruntime.** { *; }
