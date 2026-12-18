@@ -48,7 +48,9 @@ namespace Thoughtss
         public ThoughtsView(Transform parent, Font font, Action live, Action demo,
             Action progress, Action back, Action takePhoto)
         {
-            this.font = font;
+            this.font = font != null && font.dynamic && font.HasCharacter('Я')
+                ? font
+                : Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
             root = Rect(parent, "Interface", Vector2.zero, Vector2.one, Vector2.zero, Vector2.zero);
             var canvas = root.gameObject.AddComponent<Canvas>();
             canvas.renderMode = RenderMode.ScreenSpaceOverlay;
@@ -350,7 +352,7 @@ namespace Thoughtss
             text.fontStyle = bold ? FontStyle.Bold : FontStyle.Normal;
             text.color = color;
             text.alignment = align;
-            text.resizeTextForBestFit = true;
+            text.resizeTextForBestFit = font != null && font.dynamic;
             text.resizeTextMinSize = Mathf.Min(size, 17);
             text.resizeTextMaxSize = size;
             text.raycastTarget = false;
